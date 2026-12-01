@@ -2,11 +2,7 @@
 
 **Embedded Firmware Engineer | Embedded Systems | Wireless & Audio Firmware**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-shamanthpoojary.vercel.app-2ee6a8?style=for-the-badge&logo=vercel&logoColor=white)](https://shamanthpoojary.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shamanth_Poojary-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shamanth-poojary-3489631a0/)
-[![Instagram](https://img.shields.io/badge/Instagram-@yan.shamanth-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yan.shamanth/)
-[![dev.to](https://img.shields.io/badge/dev.to-shamanth__poojary-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/shamanth_poojary)
-[![Email](https://img.shields.io/badge/Email-shamanth25402@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shamanth25402@gmail.com)
+[Portfolio](https://shamanthpoojary.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shamanth-poojary-3489631a0/) · [Instagram](https://www.instagram.com/yan.shamanth/) · [Email](mailto:shamanth25402@gmail.com)
 
 I am an Embedded Firmware Engineer from Udupi, Karnataka, India, building bare-metal and RTOS firmware in C/C++ for ARM Cortex-M (STM32, ESP32, nRF5), and end-to-end audio products: TWS earbuds, soundbars and party speakers.
 
@@ -43,4 +39,4 @@ I am an Embedded Firmware Engineer from Udupi, Karnataka, India, building bare-m
 
 ---
 
-*Always curious to learn, build, and explore new technologies in embedded systems.* · 🌐 [shamanthpoojary.vercel.app](https://shamanthpoojary.vercel.app)
+*Always curious to learn, build, and explore new technologies in embedded systems.*
